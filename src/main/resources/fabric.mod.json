@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "golden-food-autoeater",
+	"version": "${version}",
+	"name": "Golden Food AutoEater",
+	"description": "Adds a golden food item upon eating which grants 10 hearts, is made for PvP",
+	"authors": [
+		"CodeVIP123!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/CodeVIP123/golden-food-autoeater"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/golden-food-autoeater/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.drawinx.goldenfoodautoeater.GoldenFoodAutoEater"
+		],
+		"fabric-datagen": [
+			"net.drawinx.goldenfoodautoeater.GoldenFoodAutoEaterDataGenerator"
+		],
+      "client": [
+        "net.drawinx.goldenfoodautoeater.GoldenFoodAutoEaterClient"
+      ]
+	},
+	"mixins": [
+		"golden-food-autoeater.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
